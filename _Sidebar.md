@@ -7,3 +7,4 @@
 ***
 
 * Getting Started
+  0. [[Simple mapping]]
