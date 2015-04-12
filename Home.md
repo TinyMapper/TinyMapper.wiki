@@ -1,4 +1,4 @@
-# Welcome to the Nelibur wiki!
+# Welcome to the TinyMapper wiki!
 ## Where can I ask questions?
 
 - **[StackOverflow](http://stackoverflow.com/)** - Use `tinymapper` tag for questions on StackOverflow
@@ -11,3 +11,6 @@
 `TinyMapper` available on [nuget](https://www.nuget.org/packages/TinyMapper/)
 
 	PM> Install-Package TinyMapper
+
+# Documentation
+* [Why TinyMapper?](https://github.com/Nelibur/Nelibur/wiki/Why-TinyMapper)
