@@ -21,10 +21,13 @@ public sealed class PersonDto
 }
 ```
 
-First of all `Bind` source type to target type, like this
+First of all `Bind` `Person` type to `PersonDto` type and we don't want map `Email` property. So it has been ignored.
 
 ```csharp
-TinyMapper.Bind<Person, PersonDto>();
+TinyMapper.Bind<Person, PersonDto>(config =>
+{
+	config.Ignore(x => x.Email);
+});
 ```
 
 ```cshar
