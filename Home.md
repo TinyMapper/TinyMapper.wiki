@@ -8,7 +8,7 @@
 * [TinyMapper: yet another object to object mapper for .net](http://www.codeproject.com/Articles/886420/TinyMapper-yet-another-object-to-object-mapper-for)
 
 
-`TinyMapper` available on [nuget](https://www.nuget.org/packages/TinyMapper/)
+`TinyMapper` available on **[nuget](https://www.nuget.org/packages/TinyMapper/)**
 
 	PM> Install-Package TinyMapper
 
