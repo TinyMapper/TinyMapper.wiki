@@ -56,7 +56,7 @@ or  code
 TypeDescriptor.AddAttributes(typeof(SourceClass), new TypeConverterAttribute(typeof(SourceClassConverter)));
 ```
 
-finally
+### 3 The last
 
 ```csharp
 TinyMapper.Bind<SourceClass, TargetClass>();
