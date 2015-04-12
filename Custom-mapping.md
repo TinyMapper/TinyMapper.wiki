@@ -14,7 +14,7 @@ public class SourceClass
 	public string LastName { get; set; }
 }
 ```
-1 Create custom type converter
+### 1 Create custom type converter
 
 ```csharp
 public sealed class SourceClassConverter : TypeConverter
@@ -38,7 +38,7 @@ public sealed class SourceClassConverter : TypeConverter
 
 Here's additional [sample](https://msdn.microsoft.com/en-us/library/ayybcxe5.aspx)
 
-2 Register the type converter
+### 2 Register the type converter
 
 Thru attribute
 
@@ -56,7 +56,7 @@ or  code
 TypeDescriptor.AddAttributes(typeof(SourceClass), new TypeConverterAttribute(typeof(SourceClassConverter)));
 ```
 
-and finally
+finally
 
 ```csharp
 TinyMapper.Bind<SourceClass, TargetClass>();
