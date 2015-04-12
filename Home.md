@@ -1,4 +1,13 @@
 # Welcome to the Nelibur wiki!
+## Where can I ask questions?
+
+- **[StackOverflow](http://stackoverflow.com/)** - Use `tinymapper` tag for questions on StackOverflow
+- **[TinyMapper Google group](https://groups.google.com/group/tinymapper)**
 
 ## What to read
 * [TinyMapper: yet another object to object mapper for .net](http://www.codeproject.com/Articles/886420/TinyMapper-yet-another-object-to-object-mapper-for)
+
+
+`TinyMapper` available on [nuget](https://www.nuget.org/packages/TinyMapper/)
+
+	PM> Install-Package TinyMapper
