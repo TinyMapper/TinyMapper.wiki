@@ -13,4 +13,4 @@
 	PM> Install-Package TinyMapper
 
 # Documentation
-* [Why TinyMapper?](https://github.com/Nelibur/Nelibur/wiki/Why-TinyMapper)
+* [[Why TinyMapper?]]
