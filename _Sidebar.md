@@ -1,7 +1,7 @@
 - [Wiki home](https://github.com/TinyMapper/TinyMapper/wiki)
 
 ***
-* [[Contributing]]
+* [Contributing](https://github.com/TinyMapper/TinyMapper/blob/master/CONTRIBUTING.markdown)
 * [Why TinyMapper?](https://github.com/TinyMapper/TinyMapper/wiki/Why-TinyMapper%3F)
 
 ***
