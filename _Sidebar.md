@@ -9,3 +9,4 @@
 * Getting Started
   0. [[Simple mapping]]
   1. [[Custom mapping]]
+  2. [[Complex mapping]]
