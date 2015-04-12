@@ -14,3 +14,4 @@
 
 # Documentation
 * [[Why TinyMapper?]]
+* [Simple mapping](https://github.com/TinyMapper/TinyMapper/wiki/Simple-mapping)
