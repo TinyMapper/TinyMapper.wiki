@@ -22,3 +22,4 @@
 1. Getting Started
     1. [Simple mapping](https://github.com/TinyMapper/TinyMapper/wiki/Simple-mapping)
     2. [Custom mapping](https://github.com/TinyMapper/TinyMapper/wiki/Custom-mapping)
+    3. [Complex mapping](https://github.com/TinyMapper/TinyMapper/wiki/Complex-mapping)
