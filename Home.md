@@ -1,5 +1,3 @@
-# 
-
 [TinyMapper](http://tinymapper.net) is an object to object mapper for .Net. The main advantage is performance. `TinyMapper` allows easily map object to object, i.e. properties or fields from one object to another.
 
 `TinyMapper` supports the following platforms:
