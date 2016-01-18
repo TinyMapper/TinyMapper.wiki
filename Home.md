@@ -7,7 +7,7 @@
 ## Where can I ask questions?
 
 - **[StackOverflow](http://stackoverflow.com/)** - Use `tinymapper` tag for questions on StackOverflow
-- **[TinyMapper Google group](https://groups.google.com/group/tinymapper)**
+- **[Issues](https://github.com/TinyMapper/TinyMapper/issues)**
 
 ## What to read
 * [TinyMapper: yet another object to object mapper for .net](http://www.codeproject.com/Articles/886420/TinyMapper-yet-another-object-to-object-mapper-for)
